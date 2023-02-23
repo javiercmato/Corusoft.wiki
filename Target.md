@@ -8,7 +8,7 @@ Consideramos que dichos usuarios con un nivel económico más limitado mostrará
 Se han identificado multitud de aplicaciones que ofrecen funcionalidades similares a las nuestras. Nos hemos enfocado en dos aplicaciones concretas puesto que son las que mayor cantidad de descargas tienen en la Play Store:
 * [EcoTicket](https://ecoticket.eco/)
 
-* [Money Lover](https://play.google.com/store/apps/details?id=com.bookmark.money&hl=es_419&gl=US)
+* [Money Lover](https://moneylover.me/)
 
 # Arquitectura de alto nivel
 ![Arquitectura-APM](https://user-images.githubusercontent.com/78744747/220900257-a8238bc5-e140-4e66-994a-8ca40d0ac823.png)
