@@ -17,7 +17,27 @@ Se han identificado multitud de aplicaciones que ofrecen funcionalidades similar
 
 ***
 
-* [Money Lover](https://moneylover.me/)
+## [Money Lover](https://moneylover.me/)
+
+![image](https://user-images.githubusercontent.com/72300062/221001411-437434f5-a2e3-4797-a325-5c56738ddbbb.png)
+![image](https://user-images.githubusercontent.com/72300062/221001463-ee244a19-9549-4f36-a51e-4b64782eb769.png)
+![image](https://user-images.githubusercontent.com/72300062/221001522-7b5c1c7b-c6dd-4422-a991-ab03dee87825.png)
+
+
+Funciones destacadas de MoneyLover
+- Múltiples dispositivos sincronizados con la misma cuenta.
+
+- Escanear recibo, para autoprocesarlos y organizarlos.
+
+- Administra deudas, préstamos e ingresos/gastos.
+
+- Permite realizar un proceso de ahorro para alcanzar unos objetivos financieros marcados.
+
+- Permite cambiar el tipo de moneda.
+
+- Recepción de notificaciones en facturas y transacciones recurrentes antes de la fecha de vencimiento.
+
+- Permite organizar en categorías los gastos, para saber cuanto dinero se gasta/ingresa en cada uno de ellos y sus porcentajes en base a gráficas.
 
 # Arquitectura de alto nivel
 ![Arquitectura-APM](https://user-images.githubusercontent.com/78744747/220900257-a8238bc5-e140-4e66-994a-8ca40d0ac823.png)
