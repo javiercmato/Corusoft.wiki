@@ -11,3 +11,8 @@ Se han identificado multitud de aplicaciones que ofrecen funcionalidades similar
 * [Money Lover](https://play.google.com/store/apps/details?id=com.bookmark.money&hl=es_419&gl=US)
 
 # Arquitectura de alto nivel
+![Arquitectura-APM](https://user-images.githubusercontent.com/78744747/220900257-a8238bc5-e140-4e66-994a-8ca40d0ac823.png)
+La arquitectura consta de dos módulos: el frontend y el backend, basado en una arquitectura en capas construída con Spring Boot.
+En el frontend se hará uso de la propia API de Android para el acceso a sensores, cámara, etc. También se harán llamadas a las APIs de terceros que se hayan identificado previamente, así como la llamada al backend.
+En el backend estarán los subsistemas encargados de la gestión de usuarios, tickets y generación de estadísticas.
+El backend se encapsulará dentro de un contenedor Docker para facilitar el acceso y el desarrollo entre los miembros del equipo, permitiendo ejecutarlo todos con la misma configuración, así como realizar un despliegue rápido de la aplicación.
