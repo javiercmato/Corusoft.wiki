@@ -10,8 +10,8 @@ Se han identificado multitud de aplicaciones que ofrecen funcionalidades similar
 
 > Funciones destacadas de EcoTicket:
 > - Una de las características más destacables de EcoTicket es que permite a los negocios digitalizar la emisión de tickets.
->   Para ello cuentan con un software que se deben descargar los negocios para permitir a los clientes, que cuenten con una tarjeta Ecoticket, recibir su ticket digital.
->   Con el lector de códigos de la tienda se escanea la tarjeta Ecoticket del teléfono del cliente, tras ello, recibirá en su cuenta su ticket digital.
+>   Para ello cuentan con un software que se deben descargar los negocios para permitir a los clientes, que cuenten con una tarjeta EcoTicket, recibir su ticket digital.
+>   Con el lector de códigos de la tienda se escanea la tarjeta EcoTicket del teléfono del cliente, tras ello, recibirá en su cuenta su ticket digital.
 >   Esta funcionalidad permite eliminar el ticket físico directamente, ya que se envía el digital a la cuenta del usuario.
 
 > ![image](https://user-images.githubusercontent.com/72300062/220995584-aaa4cf26-b75a-41fa-8415-b938cc93722b.png)
