@@ -5,7 +5,6 @@ Grupo 4 de prácticas de APM (viernes 15:30-17:00) formado por:
 * Gestión del ciclo de vida y documentación
 * Diseño e implementación de la arquitectura
 * Testing
-* Implementación de arquitectura
 
 > Juan Andrés Justo: CTO - Responsable de tecnologías no-Android
 * Uso de sensores
