@@ -1,10 +1,10 @@
 A continuación se muestran los mockups para una versión inicial de nuestra app:
 
 01. Pantalla de log-in.
-![image](https://user-images.githubusercontent.com/63512883/222496133-330b917d-b98a-4865-afc5-92436106d53c.png)
+![image](https://user-images.githubusercontent.com/63512883/222498159-ab469681-05d8-4be8-9465-f5c97cf68371.png)
 
 02. Pantalla de sign-up.
-![image](https://user-images.githubusercontent.com/63512883/222496208-6e1e2f2e-c373-48dd-91e0-d1b678886cf5.png)
+![image](https://user-images.githubusercontent.com/63512883/222498223-263da832-d7f2-4d2c-8406-23a0f4b50fad.png)
 
 03. Landing page.
 ![image](https://user-images.githubusercontent.com/63512883/222496288-e2564530-e851-4722-be18-cb04a6c56d53.png)
