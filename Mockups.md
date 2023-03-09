@@ -1,4 +1,4 @@
-A continuación se muestran los mockups para una versión inicial de nuestra app:
+A continuación se muestran los mockups para una versión inicial de nuestra app:  
 
 01. Pantalla de log-in.
 ![image](https://user-images.githubusercontent.com/63512883/222498159-ab469681-05d8-4be8-9465-f5c97cf68371.png)
