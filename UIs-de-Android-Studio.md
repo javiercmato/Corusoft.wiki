@@ -1,10 +1,15 @@
 UIs de Android Studio:  
 
 01. Pantalla de log-in:
+***
 02. Pantalla de sign-up:  
+***
 03. Landing page:  
+***
 04. Cámara:  
+***
 05. Vista de perfil:  
+***
 06. Lista de tickets escaneados:  
 
 ![MyTickets](https://user-images.githubusercontent.com/91658316/224088179-4c9f06c0-19bf-4040-a9a3-f31d8904a9a0.png)  
