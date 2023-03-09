@@ -15,7 +15,9 @@
 ***
 04. Cámara: No se ha diseñado en Android Studio por no tratarse de una pantalla popia de la aplicación, sino que consistirá en una llamada para abrir la aplicación de cámara que utilice el dispositivo.
 ***
-05. Vista de perfil:  
+05. Vista de perfil:
+
+![Perfil usuario](https://user-images.githubusercontent.com/78744747/224130250-b2e4644d-5c15-43d3-ab63-663cbfdad2a9.png)
 ***
 06. Lista de tickets escaneados:  
 
