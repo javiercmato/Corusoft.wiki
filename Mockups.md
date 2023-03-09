@@ -4,16 +4,20 @@ A continuación se muestran los mockups para una versión inicial de nuestra app
   
 ![image](https://user-images.githubusercontent.com/63512883/222498159-ab469681-05d8-4be8-9465-f5c97cf68371.png)  
 ***
+
 02. Pantalla de sign-up:  
 
 ![image](https://user-images.githubusercontent.com/63512883/222498223-263da832-d7f2-4d2c-8406-23a0f4b50fad.png)  
+***
 
 03. Landing page:  
 
 ![image](https://user-images.githubusercontent.com/63512883/222496288-e2564530-e851-4722-be18-cb04a6c56d53.png)  
+***
 
-04. Cámara.
-![image](https://user-images.githubusercontent.com/63512883/222496336-373d47cb-399f-4ed8-9ce3-2127682580bb.png)
+04. Cámara:  
+![image](https://user-images.githubusercontent.com/63512883/222496336-373d47cb-399f-4ed8-9ce3-2127682580bb.png)  
+***
 
 05. Vista de perfil.
 ![image](https://user-images.githubusercontent.com/63512883/222496380-b27c4eba-279d-44e9-97a3-18187f0737bd.png)
