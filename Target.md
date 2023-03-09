@@ -5,7 +5,7 @@ Creemos que este conjunto de la población puede ser un objetivo puesto que son 
 Consideramos que dichos usuarios con un nivel económico más limitado mostrarán mayor interés en el uso de nuestra aplicación gracias a que podrán detectar aquellos gastos que pueden considerar innecesarios y ayudarles a ahorrar dinero, beneficiando su economía personal.
 
 # Estudio de mercado
-Se han identificado multitud de aplicaciones que ofrecen funcionalidades similares a las nuestras. Nos hemos enfocado en dos aplicaciones concretas puesto que son las que mayor cantidad de descargas tienen en la Play Store:
+Se han identificado multitud de aplicaciones que ofrecen funcionalidades similares a las nuestras. Nos hemos enfocado en dos aplicaciones concretas puesto que son las que mayor cantidad de descargas tienen en la Play Store, además de que ofrecen las funcionalidades que se consideran más relevantes a estudiar. A continuación se muestran las dos aplicaciones más populares:
 ## [EcoTicket](https://ecoticket.eco/)
 
 ![image](https://user-images.githubusercontent.com/72300062/220995584-aaa4cf26-b75a-41fa-8415-b938cc93722b.png)
