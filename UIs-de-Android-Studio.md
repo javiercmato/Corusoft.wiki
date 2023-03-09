@@ -1,6 +1,12 @@
 01. Pantalla de log-in:
+
+![LOGIN](https://user-images.githubusercontent.com/72300062/224121382-0134a087-91e3-43ca-b7a9-564400ee179e.PNG)
+
 ***
-02. Pantalla de sign-up:  
+02. Pantalla de sign-up:
+
+![SIGNUP](https://user-images.githubusercontent.com/72300062/224121468-39e55487-1980-4f67-b490-b80b2c1be18d.PNG)
+
 ***
 03. Landing page:  
 
