@@ -1,5 +1,3 @@
-UIs de Android Studio:  
-
 01. Pantalla de log-in:
 ***
 02. Pantalla de sign-up:  
