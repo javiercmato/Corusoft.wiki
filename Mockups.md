@@ -16,22 +16,27 @@ A continuación se muestran los **mockups** para una versión inicial de nuestra
 ***
 
 04. Cámara:  
+
 ![image](https://user-images.githubusercontent.com/63512883/222496336-373d47cb-399f-4ed8-9ce3-2127682580bb.png)  
 ***
 
 05. Vista de perfil:  
+
 ![image](https://user-images.githubusercontent.com/63512883/222496380-b27c4eba-279d-44e9-97a3-18187f0737bd.png)  
 ***
 
 06. Lista de tickets escaneados:  
+
 ![image](https://user-images.githubusercontent.com/63512883/222496422-080a5ba9-77b7-4f82-b959-b6250c821999.png)  
 ***
 
 07. Lista de tickets escaneados (con filtros desplegados):  
+
 ![image](https://user-images.githubusercontent.com/63512883/222496467-ee7b4709-5ec6-40be-9216-1341db0ea839.png)  
 ***
 
 08.Vista para añadir un nuevo ticket (categoría y foto):  
+
 ![image](https://user-images.githubusercontent.com/63512883/222496486-6b15c860-04c6-49d5-b7d6-359d53186958.png)  
 ***
 
