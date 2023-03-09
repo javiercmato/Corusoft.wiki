@@ -30,5 +30,3 @@
 08.Vista para añadir un nuevo ticket (categoría y foto):  
 
 ![Añadir ticket](https://user-images.githubusercontent.com/74147489/224109166-b69c8cb2-f8ad-467b-a9bd-d43c04acd3c0.png)
-
-***
