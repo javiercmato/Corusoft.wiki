@@ -1,4 +1,6 @@
-**Componentes:**
+# **Componentes:**
+***
+
 
 **Actividad de login:** el objetivo es facilitar el inicio de sesión del usuario con sus credenciales correspondientes. Da acceso a la pantalla inicial y a la de sign-up.
 
