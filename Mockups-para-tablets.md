@@ -7,3 +7,4 @@ En esta página de la wiki se muestran los mockups en su versión para tablet:
 
 - My Tickets:
 
+![Captura desde 2023-04-13 12-27-55](https://user-images.githubusercontent.com/91658316/231731867-e2e0268d-138a-4b8c-b539-3b4450d1451e.png)
