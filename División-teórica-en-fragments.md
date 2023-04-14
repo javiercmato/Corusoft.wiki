@@ -1,6 +1,6 @@
 - **Menú en la barra inferior:** La parte inferior de varias actividades está ocupada por un Fragment que permite la navegabilidad entre ellas. Consiste en una barra horizontal con cinco iconos, de los cuales cada uno dirige a una actividad distinta. Estas son, en este orden: pantalla inicial, listar tickets, añadir tickets, VACÍO y ver perfil de usuario. Por tanto, esas actividades son también las que incluyen este Fragment.
 
-* **Lista de tickets:** Se mostrará en la pantalla los tickets, que cumplan con las condiciones de los filtros. Además, la pantalla de lista de tickets tendrá un scrollview con previsualizaciones de estos, que al clicarlas, se expanderán y mostrarán toda la información del ticket. Filtros y lista de tickets son dos fragments que se mostrarán en una misma pantalla cuando el dispositivo sea una tablet y se pueda aprovechar el espacio.  
+* **Lista de tickets:** Se mostrarán en pantalla los tickets del usuario a través de un scrollview con previsualizaciones de estos, que al ser clicadas, se expandirán y mostrarán toda la información del ticket correspondiente. Filtros y lista de tickets son dos fragments que se mostrarán en una misma pantalla cuando el dispositivo sea una tablet y se pueda aprovechar el espacio. En el caso de dispositivo móvil, los filtros estarán en otra pantalla, a la que se accederá clicando en el botón *Filters*.  
 
 * **Filtros:** En la pantalla _tickets filter_ se podrán filtrar los tickets por diferentes criterios. Esta lista con los filtros es un fragment.
 
