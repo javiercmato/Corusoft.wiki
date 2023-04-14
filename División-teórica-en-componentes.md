@@ -9,6 +9,6 @@
 
 * **Actividad de añadir una categoría customizada:** el propósito de esta actividad es ofrecer al usuario la posibilidad de seleccionar una categoría al guardar un ticket, sobre la cual podrá editar la máxima cantidad de dinero que quiere gastar en ella.
 
-* **Actividad de listar tickets:** el propósito de esta actividad es mostrar al usuario un listado con previsualizaciones de cada uno de sus tickets, con el nombre del comercio y una breve descripción. También existe la posibilidad de filtrar los tickets por una serie de criterios. Además, a través del botón “+”, situado en la esquina inferior derecha de la página, se ofrece la opción de añadir un nuevo ticket, redirigiendo al usuario a la actividad correspondiente.
+* **Actividad de listar tickets:** el propósito de esta actividad es mostrar al usuario un listado con previsualizaciones de cada uno de sus tickets, con el nombre del comercio y una breve descripción. También existe la posibilidad de filtrar los tickets por una serie de criterios.
 
 * **Actividad de ver perfil usuario:** esta actividad tiene como objetivo ofrecer una visualización de las principales características del usuario: nombre de pila, nombre en la aplicación y sus últimos tickets escaneados.  Comparte el mismo Fragment que las actividades anteriores, por lo que tiene acceso a las actividades de ver la pantalla inicial, añadir tickets y listar tickets.
