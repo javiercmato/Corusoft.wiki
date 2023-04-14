@@ -2,7 +2,7 @@
 
 * **Lista de tickets:** Se mostrarán en pantalla los tickets del usuario a través de un scrollview con previsualizaciones de estos, que al ser clicadas, se expandirán y mostrarán toda la información del ticket correspondiente. Filtros y lista de tickets son dos fragments que se mostrarán en una misma pantalla cuando el dispositivo sea una tablet y se pueda aprovechar el espacio. En el caso de dispositivo móvil, los filtros estarán en otra pantalla, a la que se accederá clicando en el botón *Filters*.  
 
-* **Filtros:** En la pantalla _tickets filter_ se podrán filtrar los tickets por diferentes criterios. Esta lista con los filtros es un fragment.
+* **Filtros:** En la pantalla _tickets filter_ se podrán filtrar los tickets por diferentes criterios. Esta lista con los filtros es otro fragment de nuestra aplicación.
 
 * **Añadir Ticket:** Se muestra por pantalla una sección para crear una categoría asignada al ticket que se va a escanear en la imagen.
 
