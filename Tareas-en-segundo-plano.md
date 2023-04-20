@@ -1,0 +1,1 @@
+Apenas hemos identificado tareas a realizar en segundo plano. Quizás lo más adecuado sería el cálculo de la gráficas de la pantalla de landing a partir de los datos del historial, pero creemos que esta información es mejor cachearla que calcularla cada vez en segundo plano.
