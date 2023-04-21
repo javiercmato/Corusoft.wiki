@@ -1,0 +1,1 @@
+Consideramos que nuestra aplicación no va a incluir ninguna funcionalidad que implique a la geolocalización.
