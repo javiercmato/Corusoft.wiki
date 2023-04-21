@@ -1,1 +1,5 @@
-Apenas hemos identificado tareas a realizar en segundo plano. Quizás lo más adecuado sería el cálculo de la gráficas de la pantalla de landing a partir de los datos del historial, pero creemos que esta información es mejor cachearla que calcularla cada vez en segundo plano.
+* Consulta al backend de datos históricos para el cálculo de gráficas en la pantalla de landing. La Activity (Landing) debe lanzar una petición al backend para que le envíe los datos y recibirlos.
+  - Una vez haya recibido los datos debe realizar las gráficas con ellos, para lo que utilizará otra corrutina ya que de ser largo el histórico puede ser que la representación en gráficas lleve unos segundos y sea justificable incluir eso en una corrutina.
+* Consulta al backend con petición para recibir la lista de tickets escaneados.
+* Consulta al backend con petición para recibir la lista de contactos.
+* Al realizar el login/sign up se envían en segundo plano las credenciales a la base de datos y se espera a una respuesta para saber si login/sign up es correcto y se debe dar acceso a la aplicación o no.
