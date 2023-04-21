@@ -1,5 +1,5 @@
 * Consulta al backend de datos históricos para el cálculo de gráficas en la pantalla de landing. La Activity (Landing) debe lanzar una petición al backend para que le envíe los datos y recibirlos.
   - Una vez haya recibido los datos debe realizar las gráficas con ellos, para lo que utilizará otra corrutina ya que de ser largo el histórico puede ser que la representación en gráficas lleve unos segundos y sea justificable incluir eso en una corrutina.
-* Consulta al backend con petición para recibir la lista de tickets escaneados. Al igual que en Landing, la activity *MyTickets* hace una petición al backend para obtener el listado de tickets almacenados.
+* Consulta al backend con petición para recibir la lista de tickets escaneados. Al igual que en Landing, la activity *MyTickets* hace una petición al backend para obtener el listado de tickets.
 * Consulta al backend con petición para recibir la lista de contactos.
 * Al realizar el login/sign up se envían en segundo plano las credenciales a la base de datos y se espera a una respuesta para saber si login/sign up es correcto y se debe dar acceso a la aplicación o no.
