@@ -1,5 +1,7 @@
-- Imágenes de los tickets (foto): Se almacena en el backend
+- Imágenes de los tickets (foto): Se almacena en el backend.
 - Tickets y sus datos (local, cantidad de dinero, cantidad de artículos, etc.): Se almacena en el backend.
 - Contactos: Se almacenan en el backend.
-- Credenciales usuario (login): Se almacenan en el backend.
-- Token de inicio de sesión: Se almacena en caché. 
+- Credenciales usuario (Registro): Se almacenan en el backend.
+- Token de inicio de sesión (Login): Se almacena en caché. 
+- Preferencias del usuario(Categorías): Se almacena en el backend los criterios de gasto máximo establecidos por el usuario en una categoría.
+- Datos compartidos (Tickets): Se almacena en el backend la información relacionada con la compartición de tickets entre dos usuarios.
