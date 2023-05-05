@@ -7,7 +7,7 @@ Mejoras detectadas:
 
 Como se asume que se sostendrá el dispositivo:
 
--En la siguiente imagen se observa como los usuarios suelen sostener el dispositivo:
+- En la siguiente imagen se observa como los usuarios suelen sostener el dispositivo:
 ![image](https://user-images.githubusercontent.com/72300062/236489575-a35e67a7-2826-4bf5-84c7-3df9495248db.png)
 
- -Para nuestra aplicación se estima que el usuario seguirá la regla anterior, puesto que no se utilizará de forma horizontal y a mayores a la hora de introducir los tickets normalmente se empleará 1 mano para sostener el dispositivo.
+ - Para nuestra aplicación se estima que el usuario seguirá la regla anterior, puesto que no se utilizará de forma horizontal y a mayores a la hora de introducir los tickets normalmente se empleará 1 mano para sostener el dispositivo.
