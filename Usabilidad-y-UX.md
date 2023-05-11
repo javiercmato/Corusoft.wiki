@@ -17,3 +17,6 @@
 **Cómo se va a aplicar Material Design a la app:**  
 
 - Material Design Color: El color principal va a ser el verde y el secundario el amarillo.
+- Iconos de material design.
+- Botones de material design.
+- Aplicar sombras (elevación, Z property) para resaltar contenidos.
