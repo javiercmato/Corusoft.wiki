@@ -10,4 +10,4 @@
 
 - **Segmentos de mercado - ¿A quién va dirigida la aplicación?** Nuestra aplicación está destinada a un público joven, usuarios de un dispositivo Android, dentro del rango de edades comprendido entre los 16-35 años, independientemente de su género y con un estatus socio-económico medio-bajo. Creemos que este conjunto de la población puede ser un objetivo puesto que son los que más interesados están en gestionar y poder realizar un seguimiento de sus gastos diarios.  
 
-- **Estructura de costes - ¿Cuáles son los principales costes asociados con la creación y el mantenimiento de su aplicación? ** Los costes podrían incluir la inversión en el desarrollo de la aplicación (desarrolladores), servicios de alojamiento en servidores, el soporte al cliente y publicidad.
+- **Estructura de costes - ¿Cuáles son los principales costes asociados con la creación y el mantenimiento de su aplicación?** Los costes podrían incluir la inversión en el desarrollo de la aplicación (desarrolladores), servicios de alojamiento en servidores, el soporte al cliente y publicidad.
