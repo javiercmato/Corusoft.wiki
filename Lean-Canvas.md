@@ -2,7 +2,7 @@
 
 - **Solución - ¿Cuáles son las características más importantes de nuestra solución?** La solución es una aplicación móvil que permite a los usuarios capturar los datos relevantes del ticket mediante una foto y almacenarlos en la aplicación para su fácil recuperación. Además, la aplicación permite la gestión y el filtrado de los tickets, además de una serie de estadísticas acerca de los gastos, lo que facilita la organización.  
 
-- **Propuesta de valor - ¿Qué ofrecemos? ¿Qué nos diferencia?** La propuesta de valor única de nuestra aplicación es la capacidad de capturar y almacenar fácilmente los datos del ticket de compra y ofrecer estadísticas personalizadas para ayudar a los usuarios a entender mejor sus hábitos de gasto.  
+- **Propuesta de valor - ¿Qué ofrecemos? ¿Qué nos diferencia?** La propuesta de valor única de nuestra aplicación es la capacidad de capturar y almacenar fácilmente los datos del ticket de compra y ofrecer estadísticas personalizadas para ayudar a los usuarios a entender mejor sus hábitos de gasto. Además, ofrecemos un diseño más sencillo e intuitivo para una mejor comprensión y gestión de los gastos.
 
 - **Ventaja injusta - ¿Qué va a hacer que nuestra app sea diferencial?** Una posible ventaja injusta podría ser la tecnología de reconocimiento de texto que permite a los usuarios capturar y almacenar automáticamente la información relevante del ticket. Esto es una tecnología innovadora y difícil de replicar, lo que nos da una ventaja competitiva. Además, si la aplicación cuenta con una base de usuarios leales y una comunidad activa que brindan retroalimentación, también podría ser una ventaja injusta.  
 
