@@ -1,1 +1,1 @@
--
+- **Problema**: ¿Cuál es el problema que su aplicación aborda? En este caso, el problema es la falta de una forma eficiente de guardar y administrar los tickets de compra. La gente suele perder los tickets o no recordar dónde los han guardado, lo que dificulta la gestión de los gastos y la presentación de informes.
