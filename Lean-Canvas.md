@@ -8,4 +8,4 @@
 
 - **Canales - ¿Cómo va a llegar la aplicación a los usuarios?** Los canales pueden incluir la distribución en tiendas de aplicaciones, publicidad en línea, recomendaciones de boca en boca y asociaciones con minoristas.
 
-- **Segmentos de mercado - ¿A quién va dirigida la aplicación? Nuestra aplicación está destinada a un público joven, usuarios de un dispositivo Android, dentro del rango de edades comprendido entre los 16-35 años, independientemente de su género y con un estatus socio-económico medio-bajo. Creemos que este conjunto de la población puede ser un objetivo puesto que son los que más interesados están en gestionar y poder realizar un seguimiento de sus gastos diarios.
+- **Segmentos de mercado - ¿A quién va dirigida la aplicación?** Nuestra aplicación está destinada a un público joven, usuarios de un dispositivo Android, dentro del rango de edades comprendido entre los 16-35 años, independientemente de su género y con un estatus socio-económico medio-bajo. Creemos que este conjunto de la población puede ser un objetivo puesto que son los que más interesados están en gestionar y poder realizar un seguimiento de sus gastos diarios.
