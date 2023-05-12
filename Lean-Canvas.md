@@ -6,4 +6,4 @@
 
 - **Ventaja injusta - ¿Qué va a hacer que nuestra app sea diferencial?** Una posible ventaja injusta podría ser la tecnología de reconocimiento de texto que permite a los usuarios capturar y almacenar automáticamente la información relevante del ticket. Esto es una tecnología innovadora y difícil de replicar, lo que nos da una ventaja competitiva. Además, si la aplicación cuenta con una base de usuarios leales y una comunidad activa que brindan retroalimentación, también podría ser una ventaja injusta.  
 
-- **Canales - ¿Cómo llegará su aplicación a los usuarios?** Los canales pueden incluir la distribución en tiendas de aplicaciones, publicidad en línea, recomendaciones de boca en boca y asociaciones con minoristas.
+- **Canales - ¿Cómo va a llegar la aplicación a los usuarios?** Los canales pueden incluir la distribución en tiendas de aplicaciones, publicidad en línea, recomendaciones de boca en boca y asociaciones con minoristas.
