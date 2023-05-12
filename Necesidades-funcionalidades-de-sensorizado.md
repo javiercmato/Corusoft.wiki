@@ -1,1 +1,1 @@
-- 
+- La única necesidad de sensorizado que tiene nuestra aplicación es a la hora de utilizar la cámara para escanear un ticket.
