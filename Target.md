@@ -5,7 +5,7 @@ Creemos que este conjunto de la población puede ser un objetivo puesto que son 
 Consideramos que dichos usuarios con un nivel económico más limitado mostrarán mayor interés en el uso de nuestra aplicación gracias a que podrán detectar aquellos gastos que pueden considerar innecesarios y ayudarles a ahorrar dinero, beneficiando su economía personal.
 
 # Estudio de mercado
-Se han identificado multitud de aplicaciones que ofrecen funcionalidades similares a las nuestras. Nos hemos enfocado en dos aplicaciones concretas puesto que son las que mayor cantidad de descargas tienen en la Play Store, además de que ofrecen las funcionalidades que se consideran más relevantes a estudiar. A continuación se muestran las dos aplicaciones más populares:
+Se han identificado multitud de aplicaciones que ofrecen funcionalidades similares a las nuestras. Nos hemos enfocado en tres aplicaciones concretas puesto que son las que mayor cantidad de descargas tienen en la Play Store, además de que ofrecen las funcionalidades que se consideran más relevantes a estudiar. A continuación se muestran las tres aplicaciones más populares:
 ## [EcoTicket](https://ecoticket.eco/)
 
 ![image](https://user-images.githubusercontent.com/72300062/220995584-aaa4cf26-b75a-41fa-8415-b938cc93722b.png)
@@ -24,7 +24,7 @@ Se han identificado multitud de aplicaciones que ofrecen funcionalidades similar
 ![image](https://user-images.githubusercontent.com/72300062/221001522-7b5c1c7b-c6dd-4422-a991-ab03dee87825.png)
 
 
-Funciones destacadas de MoneyLover
+Funciones destacadas de MoneyLover:
 - Múltiples dispositivos sincronizados con la misma cuenta.
 
 - Escanear recibo, para autoprocesarlos y organizarlos.
@@ -38,6 +38,22 @@ Funciones destacadas de MoneyLover
 - Recepción de notificaciones en facturas y transacciones recurrentes antes de la fecha de vencimiento.
 
 - Permite organizar en categorías los gastos, para saber cuanto dinero se gasta/ingresa en cada uno de ellos y sus porcentajes en base a gráficas.
+
+***
+
+## [1Money](https://www.1moneyapp.com/)
+
+<img src="https://github.com/javiercmato/Corusoft/assets/63512883/ece07bec-d093-45b3-ab32-54a27faeef50" width="220">
+
+<img src="https://github.com/javiercmato/Corusoft/assets/63512883/df023b5e-1a2f-402b-9477-efd85e16bb95" width="220">
+
+Entre las funcionalidades que ofrece 1Money nos parecieron interesantes las siguientes:
+
+- Posibilidad de añadir transacciones de forma instantánea.
+
+- Visualización de los gastos de forma inmediata: Como se puede ver en las imágenes anteriormente adjuntadas, la aplicación incluye gráficas que permiten visualizar rápidamente la cantidad de dinero gastada y los sectores en los que se gastó.
+
+- Sincronización: Permite utilizar la misma cuenta en distintos dispositivos mediante sincronización de datos en la nube.
 
 # Arquitectura de alto nivel
 ![Arquitectura-APM](https://user-images.githubusercontent.com/78744747/220900257-a8238bc5-e140-4e66-994a-8ca40d0ac823.png)
