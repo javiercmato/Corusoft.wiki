@@ -13,7 +13,10 @@
 ![landing](https://user-images.githubusercontent.com/63512883/224110116-d8cdeca0-1aae-4dbc-be34-8d5b83b14d22.png)
 
 ***
-04. Cámara: No se ha diseñado en Android Studio por no tratarse de una pantalla popia de la aplicación, sino que consistirá en una llamada para abrir la aplicación de cámara que utilice el dispositivo.
+04. Cámara:
+
+![camera](https://github.com/javiercmato/Corusoft/assets/63512883/b27b7032-6dbe-427b-9798-55e78ac2a54d)
+
 ***
 05. Vista de perfil:
 
