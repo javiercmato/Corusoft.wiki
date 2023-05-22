@@ -1,1 +1,1 @@
-- La única necesidad de sensorizado que tiene nuestra aplicación es a la hora de utilizar la cámara para escanear un ticket.
+- La única necesidad de sensorizado que tiene nuestra aplicación es a la hora de utilizar la cámara para escanear un ticket. Este uso ya se explicó en la página [Elementos Multimedia](https://github.com/javiercmato/Corusoft/wiki/Necesidades-de-elementos-multimedia) de la Wiki del repositorio.
