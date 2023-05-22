@@ -1,1 +1,3 @@
-Consideramos que nuestra aplicación no va a incluir ninguna funcionalidad que implique a la geolocalización.
+En el desarrollo de esta aplicación no se ha contemplado el uso del GPS debido a las características y funcionalidades del proyecto. La aplicación se centra en el análisis de los tickets de compra y la generación de gráficas y estadísticas sobre los gastos del usuario, datos que se obtienen directamente de los tickets escaneados y no requieren información de ubicación geográfica para cumplir con el objetivo principal de la aplicación.
+
+Además, al no utilizar el GPS, se evita cualquier posible impacto negativo en el rendimiento de la aplicación y se minimiza el consumo de energía del dispositivo, lo que contribuye a una experiencia de usuario más eficiente y optimizada.
