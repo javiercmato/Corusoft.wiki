@@ -1,8 +1,8 @@
 # Bienvenido/a a la wiki de Tickets Manager
 
-![logo4](https://github.com/javiercmato/Corusoft/assets/91658316/02f19f18-7a8b-4aad-8bb3-ed36d90eae3d)
+¡Bienvenido/a a la wiki oficial de Tickets Manager! Aquí encontrarás toda la información necesaria sobre nuestra aplicación móvil diseñada para facilitar la gestión y organización de tus tickets de compra.  
 
-¡Bienvenido/a a la wiki oficial de Tickets Manager! Aquí encontrarás toda la información necesaria sobre nuestra aplicación móvil diseñada para facilitar la gestión y organización de tus tickets de compra.
+![logo4](https://github.com/javiercmato/Corusoft/assets/91658316/02f19f18-7a8b-4aad-8bb3-ed36d90eae3d)
 
 ## ¿Qué es Tickets Manager?
 Tickets Manager es una aplicación para dispositivos móviles Android que te permite capturar y almacenar los datos relevantes de tus tickets de compra de forma rápida y sencilla. Con solo tomar una foto del ticket, la aplicación extrae automáticamente la información clave, como la fecha, el importe total y los productos adquiridos, y los guarda en tu dispositivo para que puedas acceder a ellos cuando lo necesites. Para conocer más información relevante visita la sección *Descripción del proyecto*.
