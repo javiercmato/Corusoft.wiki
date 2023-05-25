@@ -19,8 +19,10 @@ Se han identificado multitud de aplicaciones que ofrecen funcionalidades similar
 
 ## [Money Lover](https://moneylover.me/)
 
-![image](https://user-images.githubusercontent.com/72300062/221001411-437434f5-a2e3-4797-a325-5c56738ddbbb.png)
-![image](https://user-images.githubusercontent.com/72300062/221001463-ee244a19-9549-4f36-a51e-4b64782eb769.png)
+![image](https://user-images.githubusercontent.com/72300062/221001411-437434f5-a2e3-4797-a325-5c56738ddbbb.png)  
+
+![image](https://user-images.githubusercontent.com/72300062/221001463-ee244a19-9549-4f36-a51e-4b64782eb769.png)  
+
 ![image](https://user-images.githubusercontent.com/72300062/221001522-7b5c1c7b-c6dd-4422-a991-ab03dee87825.png)
 
 
