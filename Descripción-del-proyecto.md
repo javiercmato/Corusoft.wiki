@@ -25,21 +25,29 @@ Grupo 4 de prácticas de APM (viernes 15:30-17:00) formado por:
 * Marketing
 
 ## Descripción del proyecto
-Aplicación para guardar los tickets de la compra en el móvil. Mediante una foto se capturan los datos relevantes del ticket y se almacenan, de modo que el usuario pueda recuperarlos cuando necesite. Permitirá funcionalidades adicionales para obtener estadísticas del usuario.
-Entre sus funcionalidades destacan:
+Tickets Manager es una aplicación móvil que permite a los usuarios capturar y almacenar los datos relevantes de sus tickets de compra mediante fotografías, facilitando su organización y acceso en cualquier momento. Además, ofrece funcionalidades adicionales para obtener estadísticas y análisis de los gastos del usuario. Algunas de sus características destacadas incluyen:
 
-* Gestión de cuentas de usuario (registrar, iniciar sesión, borrar usuario).
-* Gestión de tickets (crear, borrar, editar, búsqueda y filtrado).
-* Elaboración de estadísticas (gastos mensuales, por categoría, etc).
+### Gestión de cuentas de usuario
+Tickets Manager proporciona un sistema de gestión de cuentas que permite a los usuarios registrarse, iniciar sesión y borrar sus cuentas según sea necesario.
 
-Se han identificado las siguientes **tareas críticas**:
-* Diseño de la arquitectura de la aplicación.
-* Búsqueda de API's externas que se emplearán para el desarrollo de la aplicación, así como su documentación.
-* Aprendizaje de la API de Android: cámara, GPS, almacenamiento interno, acceso a la red.
-* Diseño e implementación del backend -> asignado a Javier y Ramiro por sus conocimientos prácticos.
+### Gestión de tickets
+Los usuarios pueden crear, borrar, editar, buscar y filtrar sus tickets de compra en la aplicación, lo que les brinda un control total sobre su información. Esto garantiza que los tickets sean fáciles de encontrar y administrar.
 
-También se han identificado las siguientes **tareas no críticas**:
-* Diseño de aspectos UI/UX: diseño de un logo, paleta de colores, diseño de pantallas, etc. -> asignado a Lucas
-* Elaboración de un plan de pruebas
-* Inclusión de sistemas de autenticación de terceros: iniciar sesión con Google.
-* Elaboración de un plan de pruebas de la aplicación
+### Elaboración de estadísticas
+La aplicación ofrece la posibilidad de generar estadísticas detalladas sobre los gastos mensuales, por categoría y otros parámetros relevantes. Esto proporciona a los usuarios una visión clara de sus hábitos de compra y les ayuda a tomar decisiones financieras informadas.
+
+El desarrollo del proyecto se organiza en tareas críticas y no críticas:
+
+### Tareas críticas:
+- Diseño de la arquitectura de la aplicación.
+- Búsqueda y selección de API's externas necesarias para el desarrollo de la aplicación, así como la revisión de su documentación.
+- Aprendizaje y utilización de las API's de Android, incluyendo la cámara, el GPS, el almacenamiento interno y el acceso a la red.
+- Diseño e implementación del backend: asignado a Javier y Ramiro, quienes cuentan con conocimientos prácticos en esta área.
+
+### Tareas no críticas:
+- Diseño de aspectos UI/UX, como la creación de un logo atractivo, una paleta de colores coherente y el diseño de pantallas intuitivas. Esta tarea ha sido asignada a Lucas, especialista en diseño.
+- Elaboración de un plan de pruebas exhaustivo para garantizar la calidad y funcionalidad de la aplicación.
+- Inclusión de sistemas de autenticación de terceros, como la opción de iniciar sesión con Google.
+- Desarrollo de un plan de pruebas específico para la aplicación, que permita validar su correcto funcionamiento en diferentes escenarios.
+
+La aplicación Tickets Manager tiene como objetivo simplificar la gestión de tickets de compra, brindando a los usuarios un medio eficiente y seguro para almacenar y acceder a su información. Agradecemos tu interés en nuestro proyecto y esperamos que disfrutes utilizando Tickets Manager para mejorar tu experiencia de compra.
