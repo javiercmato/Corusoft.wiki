@@ -20,5 +20,3 @@ En Tickets Manager, existen diferentes necesidades de almacenamiento para garant
 
 - **Datos compartidos (Tickets)**
   La información relacionada con la compartición de tickets entre dos usuarios se almacena en el backend. Esto permite compartir de forma segura y controlada la información de los tickets entre los usuarios autorizados.
-
-En resumen, Tickets Manager utiliza el almacenamiento en el backend para guardar las imágenes de los tickets, los datos de los tickets, los contactos, las credenciales de los usuarios y la información relacionada con la compartición de tickets. Además, se utiliza el almacenamiento en caché para almacenar el token de inicio de sesión y se guardan las preferencias del usuario en el backend.
