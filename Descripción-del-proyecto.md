@@ -42,10 +42,10 @@ El desarrollo del proyecto se organiza en tareas críticas y no críticas:
 - Diseño de la arquitectura de la aplicación.
 - Búsqueda y selección de API's externas necesarias para el desarrollo de la aplicación, así como la revisión de su documentación.
 - Aprendizaje y utilización de las API's de Android, incluyendo la cámara, el GPS, el almacenamiento interno y el acceso a la red.
-- Diseño e implementación del backend: asignado a Javier y Ramiro, quienes cuentan con conocimientos prácticos en esta área.
+- Diseño e implementación del backend, encargado de la lógica de la aplicación.
 
 ### Tareas no críticas:
-- Diseño de aspectos UI/UX, como la creación de un logo atractivo, una paleta de colores coherente y el diseño de pantallas intuitivas. Esta tarea ha sido asignada a Lucas, especialista en diseño.
+- Diseño de aspectos UI/UX, como la creación de un logo atractivo, una paleta de colores coherente y el diseño de pantallas intuitivas.
 - Elaboración de un plan de pruebas exhaustivo para garantizar la calidad y funcionalidad de la aplicación.
 - Inclusión de sistemas de autenticación de terceros, como la opción de iniciar sesión con Google.
 - Desarrollo de un plan de pruebas específico para la aplicación, que permita validar su correcto funcionamiento en diferentes escenarios.
