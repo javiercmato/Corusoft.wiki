@@ -1,6 +1,4 @@
-## Necesidades de almacenamiento
-
-En la aplicación Tickets Manager, existen diferentes necesidades de almacenamiento para garantizar el correcto funcionamiento y la persistencia de los datos. A continuación se detallan las diferentes categorías de datos y su método de almacenamiento:
+En Tickets Manager, existen diferentes necesidades de almacenamiento para garantizar el correcto funcionamiento y la persistencia de los datos. A continuación se detallan las diferentes categorías de datos y su método de almacenamiento:
 
 - **Imágenes de los tickets (foto)**
   Las imágenes capturadas de los tickets se almacenan en el backend de la aplicación. Estas imágenes se guardan de manera segura para su posterior visualización y recuperación.
