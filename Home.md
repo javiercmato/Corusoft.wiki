@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de Tickets Manager
+# Bienvenido/a a la wiki de Tickets Manager
 
 ![logo4](https://github.com/javiercmato/Corusoft/assets/91658316/02f19f18-7a8b-4aad-8bb3-ed36d90eae3d)
 
