@@ -1,6 +1,6 @@
 # Bienvenido/a a la wiki de Tickets Manager
 
-Aquí encontrarás toda la información necesaria sobre nuestra aplicación móvil diseñada para facilitar la gestión y organización de tus tickets de compra.  
+En esta wiki encontrarás toda la información necesaria sobre nuestra aplicación móvil diseñada para facilitar la gestión y organización de tus tickets de compra.  
 
 ![logo4](https://github.com/javiercmato/Corusoft/assets/91658316/02f19f18-7a8b-4aad-8bb3-ed36d90eae3d)
 
