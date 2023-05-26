@@ -15,6 +15,8 @@
 ***
 ### Cámara:
 
+(El área que se ve en negro en la pantalla corresponde con lo que se encuentra enfocando la cámara en se momento)
+
 ![camera](https://github.com/javiercmato/Corusoft/assets/63512883/b27b7032-6dbe-427b-9798-55e78ac2a54d)
 
 ***
