@@ -1,5 +1,11 @@
 ## Problema - ¿Cuáles son los problemas que queremos resolver?
-En este caso, el problema es la falta de una forma eficiente de guardar y administrar los tickets de compra. La gente suele perder los tickets o no recordar dónde los han guardado, lo que dificulta llevar un control o gestión de los gastos.  
+En este caso, el problema que buscamos resolver es la falta de una forma eficiente de guardar y administrar los tickets de compra. A menudo, las personas pierden los tickets o no recuerdan dónde los han guardado, lo que dificulta llevar un control preciso y una gestión efectiva de los gastos. Esta situación puede resultar en una falta de conocimiento sobre los hábitos de consumo y dificultades para realizar un seguimiento de los gastos diarios, semanales o mensuales.
+
+Además, el proceso manual de organizar y archivar los tickets de compra puede ser tedioso y consumir mucho tiempo. Las personas suelen acumular montones de tickets, lo que lleva a desorden y una dificultad para acceder rápidamente a la información relevante. Esta falta de organización puede generar frustración y puede ser especialmente problemática cuando se necesita consultar un ticket específico para devoluciones o reclamaciones de garantía, por ejemplo.
+
+Al proporcionar una solución basada en una aplicación móvil, nuestra aplicación busca resolver estos problemas. Permitiendo a los usuarios digitalizar y almacenar fácilmente los tickets en un solo lugar, la aplicación proporciona una forma conveniente de mantener un registro detallado de las compras realizadas. Además, nuestra aplicación utilizará técnicas de reconocimiento óptico de caracteres (OCR) para extraer automáticamente información relevante de los tickets.
+
+Teniendo un registro digital de los tickets de compra, los usuarios podrán acceder rápidamente a su historial de compras y realizar un seguimiento de sus gastos de manera más eficiente. También podrán generar estadísticas personalizadas que les permitan visualizar en qué categorías están gastando más dinero, lo que les ayudará a tomar decisiones más informadas sobre sus hábitos de consumo.
 
 ## Solución - ¿Cuáles son las características más importantes de nuestra solución?
 La solución es una aplicación móvil que permite a los usuarios capturar los datos relevantes del ticket mediante una foto y almacenarlos en la aplicación para su fácil recuperación. Además, la aplicación permite la gestión y el filtrado de los tickets, además de una serie de estadísticas acerca de los gastos, lo que facilita la organización.  
