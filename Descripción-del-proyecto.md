@@ -7,8 +7,9 @@ Grupo 4 de prácticas de APM (viernes 15:30-17:00) formado por:
 * Testing
 
 > Juan Andrés Justo: CTO - Responsable de tecnologías no-Android
-* Uso de sensores
-* Geolocalización
+* Integración entre backend y frontend
+* Implementación del frontend
+* Búsqueda de información (documentación, ejemplos de código, etc)
 
 > Ramiro Serantes: COO - Responsable de operaciones
 * Diseño e implementación de la arquitectura
@@ -17,12 +18,16 @@ Grupo 4 de prácticas de APM (viernes 15:30-17:00) formado por:
 
 > Lucas Lara: CXO - Responsable de experiencia de usuario
 * Usabilidad y pruebas de aceptación
-* Análisis y diseño de experiencia de usuario (UX)
+* Análisis y diseño de experiencia de usuario (UI - UX)
+* Analisis de mercado
+* Implementación de frontend
 
 > Manuel Corujo: CDO - Responsable de Redes Sociales y APIs
 * Integración de APIs de terceras partes
-* Implementación de funcionalidades sociales
+* Implementación de funcionalidades sociales (Google SignIn)
+* Sensórica
 * Marketing
+
 
 ## Descripción del proyecto
 Tickets Manager es una aplicación móvil que permite a los usuarios capturar y almacenar los datos relevantes de sus tickets de compra mediante fotografías, facilitando su organización y acceso en cualquier momento. Además, ofrece funcionalidades adicionales para obtener estadísticas y análisis de los gastos del usuario. Algunas de sus características destacadas incluyen:
