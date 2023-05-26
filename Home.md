@@ -15,6 +15,6 @@ Si eres un desarrollador interesado en contribuir al proyecto de Tickets Manager
 
 ¡Gracias por visitar la wiki de Tickets Manager! Esperamos que encuentres toda la información que necesitas y disfrutes utilizando nuestra aplicación para gestionar tus tickets de compra de manera eficiente y organizada.
 
-Recuerda que cualquier consulta adicional o duda que tengas, puedes comunicarte con nuestro equipo de soporte a través de *ticketsmanager@corusoft.com*.
+Recuerda que cualquier consulta adicional o duda que tengas, puedes comunicarte con nuestro equipo de soporte a través de *corusoftapmmuei@gmail.com*.
 
 ¡Disfruta de Tickets Manager!
